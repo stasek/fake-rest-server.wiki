@@ -17,13 +17,13 @@ If you use a Kotlin, you do not need to specify a resource file. The server will
 //start in default port 7000, default resource file
 FakeServer().server() 
 //start in port 8080, resource file /fake/res.json in resources directory your project.
-FakeServer().server(port : Int = 8080,pathToFileContainsResource: String = "/fake/res.json")
+FakeServer(port : Int = 8080,pathToFileContainsResource: String = "/fake/res.json").server()
 ```
 
 If you use Java, you must specify the port and the path to the resource file.
 
 ```java
-FakeServer().server(8080,String "/fake/res.json");
+FakeServer(8080,String "/fake/res.json").server();
 ```
 ### Minimal contents of a file
 ```json
