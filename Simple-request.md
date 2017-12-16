@@ -41,6 +41,7 @@ In case of error status code 403, body _forbidden.json_.
       "login": "admin",
       "password": "killall"
     }
+}
 ]
 ```
 This post and get requests to resource ip:port/api/login/, will return the contents of the file token.json.
@@ -57,6 +58,7 @@ In case of error status code 400, body _error.json_.
     "content_type": "binary"
   }
 ]
+
 ```
 This post and get requests to resource ip:port/api/file/file.jpg, will return the contents of the file file.jpg.
 Content-Type application/octet-stream.
@@ -84,7 +86,7 @@ This checked queries for type ?last_name=Rodriguez&last_name=Fry.
 If you are using a different type, add it as a single value to the array.
 example: ?filter={"status": "open", "assignee": 123}
 use 
-```json
+```
  "required_queries": {
       "filter": ["{"status": "open", "assignee": 123}"]
     }
