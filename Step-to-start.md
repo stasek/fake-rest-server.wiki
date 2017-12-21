@@ -4,12 +4,12 @@
 
 3. **create FakeServer**
 
-   kotlin
+kotlin
 ```kotlin
 var app = FakeServer()
 ```
 
-   java
+java
 ```java
 FakeServer app = new FakeServer()
 ```
