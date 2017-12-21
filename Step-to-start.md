@@ -4,12 +4,12 @@
 
 3. **create FakeServer**
 
-kotlin
+   kotlin
 ```kotlin
 var app = FakeServer()
 ```
 
-java
+  java
 ```java
 FakeServer app = new FakeServer()
 ```
@@ -19,10 +19,10 @@ FakeServer app = new FakeServer()
 ```
 app.server()
 ```
-Fake server is available http://localhost:7000
+   Fake server is available http://localhost:7000
 
 
-If you want ip this machine use ```List<String> thisInetAddresses()```. Return list this machine ip without loop address.
+   If you want ip this machine use ```List<String> thisInetAddresses()```. Return list this machine ip without loop address.
 
 5. **stop**
 
